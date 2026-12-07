@@ -1,0 +1,16 @@
+# Secrets & runtime state - never commit these
+.env
+*.session
+*.session-journal
+youtube_cookies.txt
+state.db
+uploaded_videos.txt
+
+# Runtime output
+downloads/
+data/
+*.log
+*.log.*
+
+__pycache__/
+.venv/
