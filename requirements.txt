@@ -1,0 +1,9 @@
+telethon>=1.36
+# "[default]" also installs yt-dlp-ejs, which YouTube downloads now require
+yt-dlp[default]>=2025.11.12
+python-dotenv>=1.0
+
+# Native encryption for Telethon: ~70x faster than the pure-Python fallback, i.e. the
+# difference between ~12 MB/s and no CPU limit at all when uploading. Prebuilt wheels
+# exist for common platforms; if it fails to install on yours, delete this line.
+cryptg>=0.5

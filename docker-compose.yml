@@ -1,0 +1,10 @@
+services:
+  uploader:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATA_DIR: /data
+    volumes:
+      # state.db, bot.session, logs and youtube_cookies.txt live here
+      - ./data:/data
